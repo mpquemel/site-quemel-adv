@@ -1,0 +1,21 @@
+{
+  "name": "Melhym Quemel | Consultoria",
+  "short_name": "Melhym Quemel",
+  "description": "Consultoria em acessibilidade digital (WCAG), governança algorítmica e IA jurídica.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1D4ED8",
+  "icons": [
+    {
+      "src": "icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

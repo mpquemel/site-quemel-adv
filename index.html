@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melhym Quemel | Direito Digital, Tecnologia e Acessibilidade</title>
+    <meta name="description" content="Melhym Quemel: Consultoria em acessibilidade digital (WCAG), governança algorítmica e IA jurídica. Advogado, Mestre em Direito e Graduando em Engenharia de Software.">
+    
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#1D4ED8">
+    <link rel="apple-touch-icon" href="icon-192x192.png">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+    <header role="banner" class="site-header">
+        <div class="header-content">
+            <h1>Melhym Quemel</h1>
+            <p class="tagline">Do Código Fonte ao Código Legal: Eu audito a justiça em ambos.</p>
+            
+            <div class="a11y-controls">
+                <button id="btn-slogan" class="a11y-btn" aria-pressed="false" aria-label="Ouvir slogan em áudio">
+                    <span aria-hidden="true">🔊</span> Ouvir Slogan
+                </button>
+                <button id="theme-toggle" class="a11y-btn" aria-label="Alternar entre modo claro e escuro">
+                    <span aria-hidden="true">🌓</span> Tema
+                </button>
+                <button id="font-size-toggle" class="a11y-btn" aria-label="Aumentar ou diminuir tamanho da fonte">
+                    <span aria-hidden="true">Aa</span> Fonte
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <nav role="navigation" aria-label="Menu Principal" class="main-nav">
+        <ul class="nav-list">
+            <li><a href="#sobre" aria-current="page">Sobre Mim</a></li>
+            <li><a href="#nvda">Certificação NVDA</a></li>
+            <li><a href="#lattes">Protocolo Dr. Lattes</a></li>
+            <li><a href="#transcricao">Transcrição Jurídica</a></li>
+            <li><a href="#github">Open Source</a></li>
+            <li><a href="#servicos">Consultoria</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content" class="container" role="main">
+        
+        <section id="sobre" class="section hero-section" aria-labelledby="titulo-sobre">
+            <h2 id="titulo-sobre" class="section-title">Sobre Mim: Pioneirismo, Tecnologia e Inclusão</h2>
+            <div class="hero-grid">
+                <div class="hero-image-wrapper">
+                    <img src="perfil.jpg" 
+                         alt="Foto de Melhym Quemel. Homem com pele clara, cabelos escuros, usando óculos escuros estilo aviador, camisa social preta e gravata vermelha. Ao fundo, palmeiras e um corpo d'água. No canto inferior direito, há a marca d'água com o logotipo da OAB (esfera azul com o Cruzeiro do Sul e as letras OAB em vermelho)."
+                         class="hero-image"
+                         loading="lazy">
+                </div>
+                <div class="hero-content">
+                    <p class="hero-text">Radioamador (PY1MEL) desde os 12 anos de idade e fundador do primeiro provedor de internet de Saquarema. Após a perda visual, transformei o desafio em combustível para investigar a "caixa-preta" das tecnologias emergentes.</p>
+                    <p class="hero-text">Sou <strong>Advogado, Mestre em Direito (UNESA)</strong>, graduando em <strong>Engenharia de Software</strong>, e atuo na convergência entre o Devido Processo Legal Tecnológico e a Arquitetura de Sistemas.</p>
+                    
+                    <div class="badges-container">
+                        <a href="http://lattes.cnpq.br/4629884576807167" 
+                           target="_blank" 
+                           rel="noopener noreferrer" 
+                           class="btn btn-primary"
+                           aria-label="Acessar Currículo Lattes de Melhym Quemel (abre em nova aba)">
+                            <span aria-hidden="true">📄</span> Currículo Lattes
+                        </a>
+                        <a href="https://orcid.org/0000-0003-3103-6754" 
+                           target="_blank" 
+                           rel="noopener noreferrer" 
+                           class="btn btn-secondary"
+                           aria-label="Acessar Perfil ORCID de Melhym Quemel (abre em nova aba)">
+                            <span aria-hidden="true">🆔</span> Perfil ORCID
+                        </a>
+                        <a href="https://github.com/mpquemel" 
+                           target="_blank" 
+                           rel="noopener noreferrer" 
+                           class="btn btn-github"
+                           aria-label="Acessar Perfil no GitHub de Melhym Quemel (abre em nova aba)">
+                            <span aria-hidden="true">💻</span> GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="nvda" class="section nvda-section" aria-labelledby="titulo-nvda">
+            <h2 id="titulo-nvda" class="section-title">Certificação NVDA Certified Expert 2025</h2>
+            <div class="card card-featured">
+                <div class="card-header">
+                    <span class="badge">Especialista Certificado</span>
+                    <span class="cert-number">Certificado Nº 00756</span>
+                </div>
+                
+                <div class="nvda-content">
+                    <div class="nvda-badge-wrapper">
+                        <a href="https://certification.nvaccess.org/page/2" 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           class="badge-link"
+                           aria-label="Verificar certificação NVDA na lista oficial de certificados da NV Access (abre em nova aba)">
+                            <img src="NVDA Certified Expert 2025.png" 
+                                 alt="Selo Oficial de Certificação NVDA Expert 2025 - Clique para validar no site da NV Access"
+                                 class="nvda-badge-img"
+                                 loading="lazy">
+                            <span class="validation-link">
+                                <span aria-hidden="true">✓</span> Validar Certificado Online
+                            </span>
+                        </a>
+                    </div>
+                    
+                    <div class="nvda-text">
+                        <p class="lead">Atuação focada na garantia jurídica e técnica da inclusão digital plena. Realizo <strong>Auditoria de Código Fonte e Compliance Web</strong> para assegurar que sistemas e Lawtechs atendam não apenas às normativas brasileiras (LBI), mas atinjam o estado da arte do Padrão Internacional <strong>WCAG 2.2</strong> e normas técnicas como a <strong>ISO/IEC 40500:2012</strong>.</p>
+                        
+                        <div class="nvda-actions">
+                            <a href="Certificate 00756 Melhym Quemel.pdf" 
+                               class="btn btn-outline"
+                               target="_blank"
+                               aria-label="Visualizar certificado oficial NVDA completo em formato PDF (abre em nova aba)">
+                                <span aria-hidden="true">📜</span> Ver Certificado (PDF)
+                            </a>
+                            <a href="https://certification.nvaccess.org/page/2" 
+                               class="btn btn-link"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="Acessar a lista oficial de certificados no site da NV Access, onde eu apareço (abre em nova aba)">
+                                Acessar Lista no Site NV Access <span aria-hidden="true">→</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="lattes" class="section lattes-section" aria-labelledby="titulo-lattes">
+            <h2 id="titulo-lattes" class="section-title">Inovação em IA: Protocolo Dr. Lattes Architect</h2>
+            <div class="card card-innovation">
+                <div class="card-tags">
+                    <span class="tag tag-ai">IA Generativa</span>
+                    <span class="tag tag-research">Engenharia de Prompt</span>
+                    <span class="tag tag-gem">Gemini Gem</span>
+                </div>
+                
+                <div class="lattes-content">
+                    <div class="lattes-main">
+                        <p class="lead">Desenvolvi uma solução inovadora chamada <strong>Dr. Lattes Architect</strong> para mitigar "alucinações" de Grandes Modelos de Linguagem (LLMs) ao interagir com o sistema do CNPq.</p>
+                        
+                        <p>Através de mineração de dados no código-fonte, criei uma <strong>ontologia injetada</strong> que guia pesquisadores de forma precisa e sem erros taxonômicos. O protocolo inclui funcionalidades como:</p>
+                        
+                        <ul class="feature-list">
+                            <li><span aria-hidden="true">🔍</span> Validação de Qualis em tempo real (Oráculo Conectado)</li>
+                            <li><span aria-hidden="true">🎮</span> Gamificação de currículo (Lattes XP)</li>
+                            <li><span aria-hidden="true">👥</span> Simulação de bancas avaliadoras de editais</li>
+                            <li><span aria-hidden="true">📊</span> Análise preditiva de perfis acadêmicos</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="lattes-actions">
+                        <a href="https://gemini.google.com/gem/1KQO4HUFK8SgH8QujU9IyS5jwC6aczDiB?usp=sharing" 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           class="btn btn-gem"
+                           aria-label="Acessar o assistente virtual Gem Dr. Lattes Architect no site do Google Gemini (abre em nova aba)">
+                            <span aria-hidden="true">💎</span> Acessar Gem Dr. Lattes
+                        </a>
+                        <a href="lattes_architect.pdf" 
+                           target="_blank"
+                           class="btn btn-outline"
+                           aria-label="Ler o documento do protocolo Dr. Lattes Architect em formato PDF (abre em nova aba)">
+                            <span aria-hidden="true">📑</span> Protocolo Lattes Architect (PDF)
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="transcricao" class="section transcricao-section" aria-labelledby="titulo-transcricao">
+            <h2 id="titulo-transcricao" class="section-title">Protocolo de Transcrição Jurídica Inteligente</h2>
+            <div class="card card-transcription">
+                <div class="card-tags">
+                    <span class="tag tag-legal">Legal Ops</span>
+                    <span class="tag tag-mprj">MPRJ</span>
+                    <span class="tag tag-automation">Automação</span>
+                </div>
+                
+                <div class="transcricao-content">
+                    <div class="transcricao-intro">
+                        <p class="lead">Protocolo desenvolvido para o <strong>Ministério Público do Estado do Rio de Janeiro (MPRJ)</strong> que revoluciona o processo de transcrição de documentos jurídicos através de Inteligência Artificial.</p>
+                        
+                        <p>Este sistema automatiza a extração de texto de processos, garantindo <strong>precisão</strong>, <strong>padronização</strong> e <strong>conformidade legal</strong> nas transcrições oficiais.</p>
+                    </div>
+                    
+                    <div class="transcricao-features">
+                        <div class="feature-card">
+                            <h3><span aria-hidden="true">⚡</span> Eficiência</h3>
+                            <p>Redução drástica no tempo de processamento de documentos jurídicos</p>
+                        </div>
+                        <div class="feature-card">
+                            <h3><span aria-hidden="true">🔒</span> Conformidade</h3>
+                            <p>Alinhamento com normas de sigilo e procedimentos legais</p>
+                        </div>
+                        <div class="feature-card">
+                            <h3><span aria-hidden="true">📋</span> Padronização</h3>
+                            <p>Formato consistente e revisável para todos os documentos</p>
+                        </div>
+                    </div>
+                    
+                    <div class="transcricao-actions">
+                        <a href="transcricao_juridica_ai.pdf" 
+                           target="_blank"
+                           class="btn btn-primary"
+                           aria-label="Abrir o protocolo completo de transcrição jurídica para o MPRJ em formato PDF (abre em nova aba)">
+                            <span aria-hidden="true">📄</span> Ver Protocolo de Transcrição (PDF)
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="github" class="section github-section" aria-labelledby="titulo-github">
+            <h2 id="titulo-github" class="section-title">Open Source & Repositórios</h2>
+            <div class="card card-github">
+                <div class="card-tags">
+                    <span class="tag tag-python">Python</span>
+                    <span class="tag tag-nvda">NVDA Add-ons</span>
+                    <span class="tag tag-ai">Inteligência Artificial</span>
+                </div>
+                
+                <div class="github-content" style="display: flex; flex-direction: column; gap: var(--space-6);">
+                    <div class="github-intro">
+                        <p class="lead"><em>Transformando teoria em código executável.</em></p>
+                        <p>Mantenho um repositório ativo onde concentro meus projetos de código aberto e experimentações. Meu foco de desenvolvimento atual inclui a criação de <strong>add-ons para o leitor de telas NVDA</strong> (ampliando a acessibilidade digital na prática) e o desenvolvimento de <strong>soluções e automações robustas em Python</strong>, fortemente potencializadas por recursos de Inteligência Artificial.</p>
+                    </div>
+                    
+                    <div class="github-actions" style="margin-top: var(--space-2);">
+                        <a href="https://github.com/mpquemel" 
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn btn-github"
+                           aria-label="Acessar o repositório completo no GitHub (abre em nova aba)">
+                            <span aria-hidden="true">🐙</span> Explorar Repositórios no GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicos" class="section servicos-section" aria-labelledby="titulo-servicos">
+            <h2 id="titulo-servicos" class="section-title">Consultoria Especializada</h2>
+            <div class="grid-servicos">
+                <div class="card card-service">
+                    <div class="service-icon" aria-hidden="true">⚖️</div>
+                    <span class="tag">Legal Ops & IA</span>
+                    <h3>Eficiência Forense</h3>
+                    <p>Implementação de protocolos de transcrição judicial automatizada e automação documental através de Inteligência Artificial para órgãos públicos e advocacia.</p>
+                </div>
+                <div class="card card-service">
+                    <div class="service-icon" aria-hidden="true">🔐</div>
+                    <span class="tag">Provas Digitais</span>
+                    <h3>Governança Algorítmica</h3>
+                    <p>Pareceres técnicos e jurídicos sobre cadeia de custódia, quebra de hash probatório e o devido processo legal tecnológico frente a LLMs.</p>
+                </div>
+                <div class="card card-service">
+                    <div class="service-icon" aria-hidden="true">♿</div>
+                    <span class="tag">Acessibilidade</span>
+                    <h3>Compliance WCAG</h3>
+                    <p>Auditorias de conformidade com WCAG 2.2, ISO/IEC 40500 e adequação à Lei Brasileira de Inclusão para sites, aplicativos e documentos digitais.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section contato-section" aria-labelledby="titulo-contato">
+            <div class="contato-card">
+                <h2 id="titulo-contato">Vamos auditar a sua operação jurídica ou código?</h2>
+                <p class="contato-lead">Disponível para consultorias de adequação à ISO/IEC 40500 e implementação de fluxos de Legal Ops.</p>
+                
+                <div class="contato-email">
+                    <span class="label">Email para contato:</span>
+                    <a href="mailto:contato@quemel.adv.br" class="email-link">contato@quemel.adv.br</a>
+                </div>
+                
+                <a href="https://wa.me/5522996157005" 
+                   class="btn btn-whatsapp"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Enviar mensagem para meu WhatsApp no número 22 99615-7005 (abre aplicativo ou aba)">
+                    <span aria-hidden="true">💬</span> Falar no WhatsApp
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer role="contentinfo" class="site-footer">
+        <div class="footer-content">
+            <p class="footer-copyright">&copy; 2026 Melhym Quemel | Saquarema - RJ</p>
+            <p class="footer-a11y">Site construído sob os rigorosos padrões de Acessibilidade Extrema (WCAG 2.2 AA) e Engenharia Web Moderna.</p>
+            <div class="footer-links">
+                <a href="#main-content" class="back-to-top">Voltar ao topo <span aria-hidden="true">↑</span></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
