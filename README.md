@@ -36,4 +36,6 @@ Proporcionar uma presença online sólida, minimalista e acessível, comunicando
 Arquivos de propriedade intelectual de Melhym Pereira Quemel.
 Uso restrito para fins de backup e manutenção do domínio oficial.
 
+Veja [LICENSE](LICENSE).
+
 Desenvolvido com foco em sobriedade, ética e acessibilidade. ⚖️
